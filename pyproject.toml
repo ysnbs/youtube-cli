@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ytcli"
+version = "0.1.0"
+description = "Interactive YouTube shell: search, play, rate, comment and manage playlists from the terminal."
+readme = "Readme.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    # YouTube Data API v3 + OAuth 2.0
+    "google-api-python-client>=2.100",
+    "google-auth>=2.20",
+    "google-auth-oauthlib>=1.0",
+    "google-auth-httplib2>=0.1",
+    # mpv delegates YouTube URL resolution to yt-dlp; without it `play` fails
+    "yt-dlp>=2024.1.1",
+    # `readline` is not shipped with CPython on Windows (Tab completion + history)
+    "pyreadline3>=3.4; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]

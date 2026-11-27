@@ -1,0 +1,9 @@
+.git
+.venv
+build
+**/__pycache__
+**/*.pyc
+**/*.egg-info
+.env
+credentials
+data

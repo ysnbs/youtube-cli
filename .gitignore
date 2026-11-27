@@ -1,0 +1,13 @@
+# Secrets and local data
+data/
+credentials/
+.env
+
+# Build / packaging artifacts
+build/
+*.egg-info/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
